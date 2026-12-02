@@ -8,4 +8,4 @@
 #' @docType package
 #' @name ribge
 #'
-NULL
+"_PACKAGE"

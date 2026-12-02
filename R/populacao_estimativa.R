@@ -52,7 +52,7 @@ populacao_municipios_carrega <- function(filename, dir=".", skip=2) {
   }
   sheet <- readxl::excel_sheets(filename)
   if(length(sheet)>1) {
-    sheet <- stringr::str_extract(sheet, ".*(Munic|MUNIC).*")
+    sheet <- stringr::str_extract(sheet, ".*(munic|Munic|MUNIC).*")
     sheet <- sheet[!is.na(sheet)]
   }
   df <- tryCatch({
